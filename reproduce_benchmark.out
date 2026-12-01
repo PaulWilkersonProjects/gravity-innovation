@@ -1,3 +1,5 @@
-Benchmark |F~| (attractive, toward the source; expected 1.195 +- 0.005; 1.1981 / 1.1957 / 1.1950 at h = 0.04 / 0.02 / 0.01)
+1) Benchmark |F~| (attractive, toward the source; expected 1.195 +- 0.005; 1.1981 / 1.1957 / 1.1950 at h = 0.04 / 0.02 / 0.01)
    h = 0.040   F~ = 1.1981   residual = 8e-13   (1 s)
-   h = 0.020   F~ = 1.1957   residual = 4e-12   (5 s)
+   h = 0.020   F~ = 1.1957   residual = 4e-12   (4 s)
+2) Full-width membrane, kappa/mu = 0.1 (expected S/S0 ~ 0.92, i.e. ~8% loss)
+   h = 0.050   F0 = 1.2005   S/S0 = 0.9224   loss = 7.8%   (1 s)
